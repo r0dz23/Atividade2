@@ -1,0 +1,9 @@
+<h2>Detalhes do Produto</h2>
+
+<div *ngIf="produto">
+  <h3>{{produto.nome}}</h3>
+  <p>Preço: {{produto.preco}}</p>
+  <p>Descrição: {{produto.descricao}}</p>
+  <p *ngIf="produto.emEstoque">Status: Em estoque</p>
+  <p *ngIf="!produto.emEstoque">Status: Fora de estoque</p>
+</div>
